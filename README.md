@@ -14,9 +14,9 @@ Each code points to `/qr/<slug>/`, which logs the scan in
 <!-- scans:start -->
 | Paper | Scans |
 |---|---:|
-| [Asynchronous deployment of RL software on physical systems (JA 2026)](https://doi.org/10.17979/ja-cea.2026.47.13751) | 1 |
-| [Analysis of the timestep in RL for mobile robots (JA 2026)](https://doi.org/10.17979/ja-cea.2026.47.13780) | 0 |
-| [Time-aware mobile robot navigation with Subjective Time Maps (CMES 2026)](https://doi.org/10.32604/cmes.2026.085976) | 2 |
+| [Asynchronous deployment of RL software on physical systems (JA 2026)](https://doi.org/10.17979/ja-cea.2026.47.13751) | 2 |
+| [Analysis of the timestep in RL for mobile robots (JA 2026)](https://doi.org/10.17979/ja-cea.2026.47.13780) | 1 |
+| [Time-aware mobile robot navigation with Subjective Time Maps (CMES 2026)](https://doi.org/10.32604/cmes.2026.085976) | 3 |
 <!-- scans:end -->
 Unique visitors according to GoatCounter, updated every 6 hours by
 `scripts/update_scans.py`.
